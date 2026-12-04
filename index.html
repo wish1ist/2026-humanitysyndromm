@@ -92,23 +92,38 @@ h1{font-size:26px;margin:4px 0 4px;letter-spacing:-.02em}
 .row.on .tag{border-color:var(--line);color:var(--mut)}
 .row.on.best .st{color:var(--ink);opacity:1}
 #sheet{padding:4px 2px 0}
-.sh-eye{font-size:12px;letter-spacing:.22em;color:var(--mut);margin:6px 0 10px}
-.sh-title{font-size:30px;margin:0 0 14px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.sh-eye{font-size:11px;letter-spacing:.2em;color:var(--mut);margin:6px 0 10px}
+.sh-title{font-size:22px;margin:0 0 14px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
 #res .sh-grid{border:0;border-radius:0;margin:4px 0}
-.sh-num{display:flex;align-items:flex-end;gap:14px;margin:12px 0 8px}
-.sh-num i{font:700 96px/.9 "Space Grotesk",sans-serif;font-style:normal}
-.sh-num b{display:block;font-size:20px}.sh-num small{display:block;font-size:14px;color:var(--mut);margin-top:3px}
-.sh-h{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;letter-spacing:.3em;color:var(--mut);padding-bottom:8px;margin:30px 0 12px;border-bottom:2px solid var(--ink)}
+.sh-num{display:flex;align-items:baseline;gap:10px;margin:12px 0 14px}
+.sh-num em{font:500 24px "Space Grotesk",sans-serif;font-style:normal;color:var(--mut)}
+.sh-bar{height:7px;background:rgba(235,233,225,.16);filter:url(#rg);margin:4px 0 0}
+.sh-bar u{display:block;height:100%;background:var(--ink)}
+.sh-cap{font-size:12px;letter-spacing:.26em;margin-top:12px;color:var(--mut)}
+.sh-num i{font:700 62px/.9 "Space Grotesk",sans-serif;font-style:normal}
+.sh-num b{display:block;font-size:15px}.sh-num small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.sh-h{display:flex;justify-content:space-between;align-items:baseline;font-size:12px;letter-spacing:.26em;color:var(--mut);padding-bottom:8px;margin:30px 0 12px;border-bottom:2px solid var(--ink)}
 .sh-h em{font-style:normal;letter-spacing:.18em}
-.sh-m{display:flex;justify-content:space-between;font-size:13px;letter-spacing:.14em;color:var(--mut);margin:24px 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-.sh-m em{font-style:normal}
-.r{border-left:4px solid var(--c);padding:5px 0 5px 12px;margin:10px 0}
-.r b{display:block;font-size:17px;line-height:1.35}
-.r small{display:block;font-size:13px;color:var(--mut);margin-top:2px}
-.r.big b{font-size:21px}
-.sh-empty{color:var(--mut);font-size:14px;margin:10px 0}
-.sh-foot{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.12em;color:var(--mut);border-top:2px solid var(--ink);padding-top:12px;margin-top:34px}
+.sh-m{display:flex;justify-content:space-between;align-items:center;background:rgba(235,233,225,.07);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:10px 14px;margin:22px 0 0;font-size:14px;letter-spacing:.14em;font-weight:700;color:var(--ink)}
+.sh-m em{font-style:normal;font-size:11px;font-weight:400;color:var(--mut);letter-spacing:.1em}
+.r{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 4px;border-bottom:1px solid var(--line)}
+.r b{display:block;font-size:15px;line-height:1.35}
+.r small{display:block;font-size:12px;color:var(--mut);margin-top:3px}
+.r.big b{font-size:16px}
+.r .ic{width:24px;height:26px;margin:0;flex:none}
+.sh-empty{color:var(--mut);font-size:13px;margin:10px 0}
+.sh-foot{display:flex;justify-content:space-between;font-size:11px;letter-spacing:.12em;color:var(--mut);border-top:2px solid var(--ink);padding-top:12px;margin-top:34px}
 .sh-btns{display:flex;gap:10px;margin:22px 0 0}
+#chk h1{font-size:22px}
+.tab{font-size:12px;padding:6px 10px}
+.mh b{font-size:14px;letter-spacing:.18em}
+.mh i{font-size:11px}
+.row,.row.on{padding:13px 6px;gap:12px}
+.row .ck{width:24px;height:24px;border-radius:7px;font-size:13px}
+.ti{font-size:15px}
+.ve{font-size:12px}
+.ic{width:26px;height:28px}
+#cnt{font-size:13px;letter-spacing:.12em}
 .hint{margin:12px 0 0}
 .i1,.i2,.i3,.i4,.i5{animation:up .8s ease-out both}
 .i1{animation-delay:.6s}.i2{animation-delay:.8s}.i3{animation-delay:1s}.i4{animation-delay:1.2s}.i5{animation-delay:1.4s}
@@ -141,7 +156,7 @@ h1{font-size:26px;margin:4px 0 4px;letter-spacing:-.02em}
  <div id="chk" style="display:none">
   
   <h1 id="who"></h1>
-  <p class="sub">다녀온 공연을 체크하고, 가장 좋았던 공연은 오른쪽 아이콘을 눌러 표시해 주세요. (최대 3개)</p>
+  <p class="sub">다녀온 공연을 체크하고,<br>가장 좋았던 공연은 오른쪽 아이콘을 눌러 표시해 주세요. (최대 3개)</p>
   <button class="btn ghost sm" id="re">← 닉네임 수정</button>
   <div class="tabs" id="tabs"></div>
   <div id="list"></div>
@@ -160,8 +175,8 @@ h1{font-size:26px;margin:4px 0 4px;letter-spacing:-.02em}
 var K={t:"염소의 뿔 개의 심장",j:"이종서",g:"이재경"},C={t:"#ebe9e1",j:"#b4b4ba",g:"#7e7e86"};
 var R=[
 ["t","1-25","창작가의 방","고요의 방"],["t","2-7","Back to home","Space Soda2002"],["t","3-25","남의 일기장 훔쳐보는 게 젤 재밌지","성공회대 피츠버그홀"],["t","5-30","종이를 접자-!","언플러그드 라운지"],["t","6-14","시와 여름","언플러그드 홍대"],["t","8-27","2026 헬로루키 예선","현대카드 UNDERSTAGE"],["t","9-19","UZUPA LIVE","우주파"],["t","9-30","2026 헬로루키 세미파이널","EBS 스페이스 홀"],["t","10-2","그리는 그리움","언플러그드 홍대"],["t","10-22","Maybe Tomorrow","구름아래소극장"],["t","10-31","헬로루키 게릴라","현대카드 뮤직라이브러리"],["t","11-8","사랑이라 불리는 것들","고요의 방"],["t","11-20","2026 헬로루키 결선","블루스퀘어 우리WON뱅킹홀"],["t","11-21","제37회 유재하 음악 경연대회","강북소나무홀"],["t","11-26","아지트 12번지","언플러그드 라운지"],["t","11-29","기록을 남기는 법","삼매소"],["t","12-4","나무를 심는 마음으로","록집"],["t","12-19","TONE Studio Stay-easy 1회차","톤 스튜디오"],["t","12-19","TONE Studio Stay-easy 2회차","톤 스튜디오"],["t","12-24","《와우성탄특급》 WOW Christmas Express","고요의 방"],
-["j","1-8","사랑의 가능성","아지토홀"],["j","1-11","클로버를 접자-!","언플러그드 라운지"],["j","2-14","Our Valentines","언플러그드 라운지"],["j","2-18","클럽웬즈데이","언플러그드 홍대"],["j","2-22","Live house vol.5","엔젤리즘"],["j","3-7","몽상가의 밤","언플러그드 홍대"],["j","4-2","행복집 pt.3","언플러그드 라운지"],["j","4-3","칭구","언플러그드 홍대"],["j","5-16","If You Wish Upon : Vol.4","언플러그드 홍대"],["j","6-19","P.S.","언플러그드 홍대"],["j","7-11","Halation","언플러그드 홍대"],["j","8-1","이종서 단독공연","고요의 방"],["j","9-4","ON/OFF","언플러그드 라운지"],["j","10-5","월요병 대피소","언플러그드 라운지"],["j","10-11","웃으면 안 되는 신아영 돌잔치","언플러그드 라운지"],["j","10-16","Autumn Message","언플러그드 라운지"],["j","10-28","클럽웬즈데이","언플러그드 홍대"],["j","11-15","신선놀음 vol.3","생기 스튜디오"],["j","12-6","휘파람 부는 사람","언플러그드 홍대"],["j","12-20","冬 : 겨울날의 하루","언플러그드 라운지"],
-["g","3-14","버릴 수 없는 것들","언플러그드 홍대"],["g","4-27","월요일의 거짓말","생기 스튜디오"],["g","6-21","Afterglow","언플러그드 홍대"],["g","8-2","톤앤뮤직 플리라이브 vol.3","고라니특공대"]
+["j","1-8","사랑의 가능성","아지토홀"],["j","1-11","클로버를 접자-!","언플러그드 라운지"],["j","2-14","Our Valentines","언플러그드 라운지"],["j","2-18","클럽웬즈데이","언플러그드 홍대"],["j","2-22","Live house vol.5","엔젤리즘"],["j","3-7","몽상가의 밤","언플러그드 홍대"],["j","4-26","행복집 pt.3","언플러그드 라운지"],["j","4-3","칭구","언플러그드 홍대"],["j","5-16","If You Wish Upon : Vol.4","언플러그드 홍대"],["j","6-19","P.S.","언플러그드 홍대"],["j","7-11","Halation","언플러그드 홍대"],["j","8-1","이종서 단독공연","고요의 방"],["j","9-4","ON/OFF","언플러그드 라운지"],["j","10-5","월요병 대피소","언플러그드 라운지"],["j","10-11","웃으면 안 되는 신아영 돌잔치","언플러그드 라운지"],["j","10-16","Autumn Message","언플러그드 라운지"],["j","10-28","클럽웬즈데이","언플러그드 홍대"],["j","11-15","신선놀음 vol.3","생기 스튜디오"],["j","12-6","휘파람 부는 사람","언플러그드 홍대"],["j","12-20","冬 : 겨울날의 하루","언플러그드 라운지"],
+["g","3-14","버릴 수 없는 것들","언플러그드 홍대"],["g","4-27","월요일의 거짓말","생기 스튜디오"],["g","5-17","엇갈림 통신","언플러그드 홍대"],["g","6-21","Afterglow","언플러그드 홍대"],["g","8-2","톤앤뮤직 플리라이브 vol.3","고라니특공대"]
 ];
 /* 공연 id = 아티스트_날짜 (같은 날 같은 아티스트가 둘이면 _2). 목록을 고쳐도 체크가 밀리지 않음 */
 var seen={};
@@ -170,6 +185,7 @@ I.sort(function(a,b){return a.m*100+a.d-(b.m*100+b.d)});
 var ART=document.getElementById("hero");
 var S={c:{},b:{},m:{},name:"",f:"all"},KEY="kr26recap_v2";
 try{var sv=JSON.parse(localStorage.getItem(KEY)||"null");if(sv){S.c=sv.c||{};S.b=sv.b||{};S.m=sv.m||{};S.name=sv.name||""}else{var ov=JSON.parse(localStorage.getItem("kr26recap")||"null");if(ov)S.name=ov.name||""}}catch(e){}
+(function(){var o="j_4-2",n="j_4-26";[S.c,S.b,S.m].forEach(function(m){if(m[o]!==undefined){m[n]=m[o];delete m[o]}})})();
 function save(){try{localStorage.setItem(KEY,JSON.stringify({c:S.c,b:S.b,m:S.m,name:S.name}))}catch(e){}}
 function $(i){return document.getElementById(i)}
 var now=new Date();
@@ -197,7 +213,7 @@ function list(){
   '<button class="ck" aria-label="관람 체크">'+(S.c[it.id]?"✓":"")+'</button>'+'<div class="mid"><div class="who">'+K[it.k]+'</div><div class="ti">'+esc(it.n)+'</div><div class="ve">'+pad(it.m)+"."+pad(it.d)+" @ "+esc(it.v)+'<span class="wh"> · '+K[it.k]+'</span>'+(up(it)?'<span class="tag">예정</span>':"")+'</div></div>'+
   '<button class="st" aria-label="베스트 표시">'+'<span class="ic"></span>'+'</button></div>'});
  $("list").innerHTML=h;
- var a=stats("");$("cnt").textContent="관람 "+a.c+" · 베스트 "+a.b;
+ var a=stats("");$("cnt").textContent="ATTENDED "+a.c+" · BEST "+a.b;
 }
 function draw(){tabs();list()}
 $("tabs").onclick=function(e){var b=e.target.closest(".tab");if(b){S.f=b.dataset.f;draw()}};
@@ -322,14 +338,14 @@ function poster(){
 }
 function renderSheet(){
  var att=I.filter(function(it){return S.c[it.id]}),bs=I.filter(function(it){return S.b[it.id]}),SN={t:"염뿔개심",j:"이종서",g:"이재경"},h="",mo;
- function row(it,big){return '<div class="r k-'+it.k+(big?" big":"")+'"><b>'+esc(it.n)+'</b><small>'+pad(it.m)+"."+pad(it.d)+" @ "+esc(it.v)+" · "+SN[it.k]+'</small></div>'}
+ function row(it,big){return '<div class="r k-'+it.k+(big?" big":"")+'"><div><b>'+esc(it.n)+'</b><small>'+pad(it.m)+"."+pad(it.d)+" @ "+esc(it.v)+" · "+SN[it.k]+'</small></div>'+(big?'<span class="ic"></span>':"")+'</div>'}
  h+='<div class="sh-eye">2026 LIVE RECAP · '+esc(S.name||"나")+'</div><h2 class="sh-title">염소의 뿔 개의 심장</h2>';
  if(HERO_URL)h+='<img class="sh-grid" alt="" src="'+HERO_URL+'">';
- h+='<div class="sh-num"><i>'+att.length+'</i><div><b>번의 라이브</b><small>전체 '+I.length+'개 중</small></div></div>';
+ h+='<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rg" x="-5%" y="-300%" width="110%" height="700%"><feTurbulence type="fractalNoise" baseFrequency=".03 .5" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></svg><div class="sh-num"><i>'+att.length+'</i><em>/ '+I.length+'</em></div><div class="sh-bar"><u style="width:'+(att.length/I.length*100).toFixed(1)+'%"></u></div><div class="sh-cap">2026 LIVE</div>';
  h+='<div class="sh-h"><span>BEST LIVE</span><em>★ '+bs.length+'</em></div>'+(bs.length?bs.slice(0,8).map(function(it){return row(it,1)}).join(""):'<p class="sh-empty">오른쪽 아이콘으로 베스트 공연을 골라 보세요</p>');
  h+='<div class="sh-h"><span>ALL SHOWS</span><em>'+att.length+' SHOWS</em></div>';
  if(!att.length)h+='<p class="sh-empty">체크한 공연이 없어요</p>';
- for(mo=1;mo<=12;mo++){var its=att.filter(function(z){return z.m===mo});if(its.length)h+='<div class="sh-m"><span>'+pad(mo)+' / MONTH</span><em>'+its.length+' SHOWS</em></div>'+its.map(function(it){return row(it)}).join("")}
+ for(mo=1;mo<=12;mo++){var its=att.filter(function(z){return z.m===mo});if(its.length)h+='<div class="sh-m"><span>'+MN[mo-1]+'</span><em>'+its.length+' SHOWS</em></div>'+its.map(function(it){return row(it)}).join("")}
  h+='<div class="sh-foot"><span>염소의 뿔 개의 심장 · 2026</span><span>END OF FILE ■</span></div>';
  $("sheet").innerHTML=h}
 $("go").onclick=function(){renderSheet();var f=function(){$("out").style.display="none";$("out").src=poster();renderSheet()},tx=I.map(function(i){return i.n+i.v}).join("")+(S.name||"")+"염소의 뿔 개의 심장이종서이재경번의 라이브0123456789LIVE SHOWS·2026 RECAP BEST MONTHLY ALL END OF FILE ■★/@.",fl=[document.fonts.load('600 40px "Pretendard Variable"',tx),document.fonts.load('400 20px "Pretendard Variable"',tx)];try{Promise.race([Promise.all(fl),new Promise(function(r){setTimeout(r,12000)})]).then(f,f)}catch(e){f()}$("chk").style.display="none";$("bar").style.display="none";$("res").style.display="block";window.scrollTo(0,0)};
